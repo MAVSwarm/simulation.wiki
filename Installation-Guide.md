@@ -1,4 +1,3 @@
-# Simulation Install Guide
 ## Install ros-kinetic-desktop-full:
 follow the guide in http://wiki.ros.org/kinetic/Installation/Ubuntu to install ros kinetic
 ## Install gazebo-7.5.0:
