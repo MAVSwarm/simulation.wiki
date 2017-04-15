@@ -10,7 +10,8 @@ $ git clone https://github.com/PX4/Firmware.git
 $ cd Firmware; checkout v1.5.5 -b v1.5.5
 $ git submodule update --init --recursive
 $ make posix_sitl_default gazebo
-```## setup catkin workspace：
+```
+## setup catkin workspace：
 Use the following steps to setup your catkin workspace.
 ```bash
 cd ~
