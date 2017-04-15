@@ -27,7 +27,7 @@ source ~/.bashrc
 sudo apt install ros-kinetic-mavros ros-kinetic-mavros-extras ros-kinetic-rosjava -y
 ```
 ## Get the simulation source code
-Clone the following git repositories to the source folder of the catkin workspace `~/catkin_ws/src`. The required packages are 'navigator', 'navigator_msgs', 'launcher', 'local_position_simulator'. These packages are included in the MAVSwarm organization.
+Clone the 'simulation' repository to the catkin workspace source directory. Update the submodules with `git submodule update --recursice --init`.
 ## Setup necessary environment variables
 In `~/.bashrc`, add the following lines.`~/workspace/Firmware` is the example PX4 firmware source code path. Replace this path with the actual path of the source code on your machine.
 ```bash
